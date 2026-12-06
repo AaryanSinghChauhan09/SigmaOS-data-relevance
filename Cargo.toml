@@ -5,8 +5,10 @@ edition = "2021"
 license = "GPL-3.0-or-later"
 description = "SigmaOS data-relevance component"
 
-[dependencies]
-
 [lib]
 name = "sigmaos_data_relevance"
 path = "src/lib.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
