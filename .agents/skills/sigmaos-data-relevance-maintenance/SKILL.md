@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-relevance-maintenance
-description: Maintain SigmaOS-data-relevance (system): data relevance model.
+description: "Maintain SigmaOS-data-relevance (system): data relevance model."
 ---
 
 # SigmaOS-data-relevance Maintenance & Parity Skill
