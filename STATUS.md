@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** data relevance model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-relevance` · Version `0.1.0` · Kind `data_engineering` · Category `Data Engineering`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
