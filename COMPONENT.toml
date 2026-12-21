@@ -7,7 +7,7 @@ description = "data relevance model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-relevance"]
 depends_on = []
 
 [maturity]
