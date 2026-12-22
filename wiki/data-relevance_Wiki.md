@@ -4,7 +4,7 @@ data relevance model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-relevance`
 - **Maturity:** Implemented
 - **Language:** rust
 
